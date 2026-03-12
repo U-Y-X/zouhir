@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOUHIR.CAM | Photography Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">ZOUHIR.CAM</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#gallery">Photos</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about" class="signup-link">À propos</a></li>
+            </ul>
+<div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="#gallery" class="mobile-link">Photos</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#about" class="mobile-link">À propos</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-tagline">Visual Storytelling</p>
+            <h1 class="hero-title">Capturing Moments<br>Creating Memories</h1>
+            <a href="#contact" class="hero-cta">View Portfolio</a>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <p class="section-subtitle">Portfolio</p>
+            <h2 class="section-title">Selected Works</h2>
+        </div>
+        
+        <div class="gallery-grid">
+            <!-- Gallery Item 1 -->
+            <div class="gallery-item large">
+                <div class="gallery-image">
+                    <img src="images/photo1.jpeg" alt="Wedding Photography" loading="lazy">
+                </div>
+                <p class="gallery-label"> Wedding</p>
+            </div>
+            
+            <!-- Gallery Item 2 -->
+            <div class="gallery-item">
+                <div class="gallery-image">
+                    <img src="images/photo2.jpeg" alt="Sports Photography" loading="lazy">
+                </div>
+                <p class="gallery-label">Football</p>
+            </div>
+            
+            <!-- Gallery Item 3 -->
+            <div class="gallery-item">
+                <div class="gallery-image">
+                    <img src="images/photo3.jpeg" alt="Events Photography" loading="lazy">
+                </div>
+                <p class="gallery-label">Évènemens</p>
+            </div>
+            
+            <!-- Gallery Item 4 -->
+            <div class="gallery-item">
+                <div class="gallery-image">
+                    <img src="images/photo4.jpeg" alt="Portraits" loading="lazy">
+                </div>
+                <p class="gallery-label">Portraits</p>
+            </div>
+            
+            <!-- Gallery Item 5 -->
+            <div class="gallery-item large">
+                <div class="gallery-image">
+                    <img src="images/photo5.jpeg" alt="Fashion Photography" loading="lazy">
+                </div>
+                <p class="gallery-label">Fashion</p>
+            </div>
+            
+            <!-- Gallery Item 6 -->
+            <div class="gallery-item">
+                <div class="gallery-image">
+                    <img src="images/photo6.jpeg" alt="Landscapes" loading="lazy">
+                </div>
+                <p class="gallery-label">Contenue</p>
+            </div>
+            
+            <!-- Gallery Item 7 -->
+            <div class="gallery-item">
+                <div class="gallery-image">
+                    <img src="images/photo7.jpeg" alt="Commercial Photography" loading="lazy">
+                </div>
+                <p class="gallery-label">Commercial</p>
+            </div>
+            
+            <!-- Gallery Item 8 -->
+            <div class="gallery-item">
+                <div class="gallery-image">
+                    <img src="images/photo8.jpeg" alt="Lifestyle Photography" loading="lazy">
+                </div>
+                <p class="gallery-label">Lifestyle</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <!-- Left Column: Contact Info -->
+            <div class="contact-info">
+                <div class="section-header">
+                    <p class="section-subtitle">Get in Touch</p>
+                    <h2 class="section-title">Let's Create Together</h2>
+                </div>
+                <p class="contact-text">Available for weddings, events, portraits, and commercial projects.</p>
+                <a href="mailto:contact@zouhir.cam" class="contact-email">contact@zouhir.cam</a>
+                <div class="contact-social">
+                    <a href="#" class="social-link" aria-label="TikTok">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Column: Interactive Camera -->
+            <div class="camera-section">
+                <div class="camera-container" id="cameraContainer">
+                    <!-- Camera Body -->
+                    <div class="camera-body">
+                        <div class="camera-top">
+                            <div class="camera-flash"></div>
+                            <div class="camera-viewfinder"></div>
+                        </div>
+                        <div class="camera-lens">
+                            <div class="lens-inner"></div>
+                            <div class="lens-reflection"></div>
+                        </div>
+                        <div class="camera-brand">ZOUHIR.CAM</div>
+                    </div>
+                    <!-- Capture Button -->
+                    <button class="capture-btn" id="captureBtn">
+                        <span class="btn-text">CAPTURER</span>
+                        <span class="btn-ring"></span>
+                    </button>
+                </div>
+                
+                <!-- Hidden Form (appears after capture) -->
+                <div class="contact-form-wrapper" id="contactForm">
+                    <form class="contact-form">
+                        <h3 class="form-title">Capture Your Moment</h3>
+                        <input type="text" placeholder="Your Name" class="form-input" required>
+                        <input type="email" placeholder="Your Email" class="form-input" required>
+                        <textarea placeholder="Your Message" class="form-input form-textarea" rows="4" required></textarea>
+                        <button type="submit" class="form-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Effect Overlay -->
+    <div class="flash-overlay" id="flashOverlay"></div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-profile">
+                <div class="profile-image">
+                    <img src="images/porte.jpeg" alt="Zouhir - Professional Photographer" loading="lazy">
+                </div>
+            </div>
+            <h2 class="about-title">Zouhir - Professional Photographer</h2>
+            <p class="about-bio">
+                With a passion for capturing life's most precious moments, I specialize in cinematic and event photography. 
+                My approach combines artistic vision with technical expertise to create timeless images that tell compelling stories. 
+                From grand weddings to intimate portraits, every shoot is an opportunity to create lasting memories.
+            </p>
+            <p class="about-education">
+                <span class="education-label">Education:</span> Diploma in Visual Arts & Professional Photography from New York Film Academy (NYFA)
+            </p>
+            <div class="about-social">
+                <a href="#" class="social-link" aria-label="TikTok">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="WhatsApp">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Snapchat">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.206.793c.99 0 4.347.276 5.93 4.023.529 1.193.403 3.219.299 4.847l-.003.06c-.012.17-.022.34-.022.511 0 .171.01.342.022.512l.003.06c.104 1.628.23 3.654-.299 4.847-1.583 3.747-4.94 4.023-5.93 4.023-1.01 0-4.358-.276-5.93-4.023-.529-1.193-.403-3.219-.299-4.847l.003-.06c.012-.17.022-.34.022-.511 0-.171-.01-.342-.022-.512l-.003-.06c-.104-1.628-.23-3.654.299-4.847 1.572-3.747 4.92-4.023 5.93-4.023zM8.884 15.608c.56-.865.776-1.85.691-2.818l-.018-.182-.017-.185c-.078-.232-.142-.467-.142-.707 0-.885.717-1.604 1.604-1.604.887 0 1.604.719 1.604 1.604 0 .24-.064.475-.142.707l-.017.185-.018.182c-.085.968.131 1.953.691 2.818-1.035.512-2.688 1.031-3.836 1.031s-2.801-.519-3.836-1.031zm7.066-.209c.56.865.776 1.85.691 2.818l.018.182.017.185c.078.232.142.467.142.707 0 .885-.717 1.604-1.604 1.604-.887 0-1.604-.719-1.604-1.604 0-.24.064-.475.142-.707l.017-.185.018-.182c.085-.968-.131-1.953-.691-2.818 1.035-.512 2.688-1.031 3.836-1.031s2.801.519 3.836 1.031zM9.254 9.25c.552 0 1 .449 1 1 0 .551-.448 1-1 1-.552 0-1-.449-1-1 0-.551.448-1 1-1zm5.492 0c.552 0 1 .449 1 1 0 .551-.448 1-1 1-.552 0-1-.449-1-1 0-.551.448-1 1-1z"/></svg>
+                </a>
+                <a href="#" class="social-link" aria-label="YouTube">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-logo">ZOUHIR.CAM</p>
+            <p class="footer-copyright">© 2024 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Hard-Coded JavaScript Toggle - Force Display
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        menuBtn.onclick = () => {
+            menuBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        };
+        
+        // Close menu when clicking on links
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuBtn.classList.remove('active');
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Gallery items fade-in on scroll
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        galleryItems.forEach(item => {
+            observer.observe(item);
+        });
+
+        // =====================================================
+        // Scroll-Triggered Image Reveal + Click-to-Fix - MOBILE ONLY
+        // =====================================================
+        
+        // Check if device is mobile (screen width < 768px or touch device)
+        const isMobile = window.matchMedia('(max-width: 768px)').matches || 
+                         ('ontouchstart' in window) || 
+                         (navigator.maxTouchPoints > 0);
+        
+        if (isMobile) {
+            // MOBILE: Use Intersection Observer for scroll-triggered reveal
+            const galleryImages = document.querySelectorAll('.gallery-image img');
+            let lockedImage = null; // Track the currently locked image
+            
+            // Strict threshold - only image in center (60-70% visible) gets focus
+            const imageRevealOptions = {
+                root: null,
+                rootMargin: '-15% 0px -15% 0px', // Center area of viewport
+                threshold: 0.6 // Image must be 60% visible to get focus
+            };
+            
+            const imageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    const img = entry.target;
+                    const galleryImage = img.closest('.gallery-image');
+                    
+                    // If there's a locked image, only that image can stay revealed
+                    if (lockedImage && lockedImage !== img) {
+                        // There's a locked image and this is NOT it
+                        // Only reveal if this image meets threshold AND is the locked one
+                        if (!img.classList.contains('is-locked')) {
+                            img.classList.remove('revealed');
+                        }
+                        return;
+                    }
+                    
+                    // If this image IS locked, keep it revealed regardless of scroll
+                    if (img.classList.contains('is-locked')) {
+                        img.classList.add('revealed');
+                        return;
+                    }
+                    
+                    // Normal scroll reveal logic - threshold based
+                    if (entry.isIntersecting && entry.intersectionRatio >= 0.6) {
+                        // Image is in focus (center of screen) - clear blur
+                        img.classList.add('revealed');
+                    } else {
+                        // Image is NOT in focus - return to blurred state
+                        img.classList.remove('revealed');
+                    }
+                });
+            }, imageRevealOptions);
+            
+            // =====================================================
+            // CLICK-TO-FIX INTERACTION
+            // =====================================================
+            
+            galleryImages.forEach(img => {
+                // Add click event listener for click-to-fix
+                img.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const galleryItem = this.closest('.gallery-item');
+                    const galleryImage = this.closest('.gallery-image');
+                    
+                    // Toggle locked state
+                    const isCurrentlyLocked = this.classList.contains('is-locked');
+                    
+                    if (isCurrentlyLocked) {
+                        // Unlock: remove locked classes
+                        this.classList.remove('is-locked');
+                        galleryImage.classList.remove('is-locked');
+                        galleryItem.classList.remove('is-locked');
+                        lockedImage = null; // Clear locked image reference
+                    } else {
+                        // Lock: add locked classes
+                        this.classList.add('is-locked');
+                        galleryImage.classList.add('is-locked');
+                        galleryItem.classList.add('is-locked');
+                        lockedImage = this; // Store reference to locked image
+                        
+                        // Immediately reveal the locked image
+                        this.classList.add('revealed');
+                        
+                        // Blur all other images immediately
+                        galleryImages.forEach(otherImg => {
+                            if (otherImg !== this) {
+                                otherImg.classList.remove('revealed');
+                            }
+                        });
+                    }
+                });
+                
+                // Also observe the image for scroll reveal
+                imageObserver.observe(img);
+            });
+        }
+        // PC: No scroll reveal - hover effect is handled by CSS only
+
+        // Interactive Camera
+        const captureBtn = document.getElementById('captureBtn');
+        const cameraContainer = document.getElementById('cameraContainer');
+        const contactForm = document.getElementById('contactForm');
+        const flashOverlay = document.getElementById('flashOverlay');
+        let captured = false;
+
+        captureBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (!captured) {
+                // Trigger flash
+                flashOverlay.classList.add('flash-active');
+                
+                // Play shutter sound
+                const shutterSound = new Audio('sounds/shutter.mp3');
+                shutterSound.play().catch(() => {});
+                
+                // After flash, hide camera and show form
+                setTimeout(() => {
+                    flashOverlay.classList.remove('flash-active');
+                    cameraContainer.classList.add('camera-hidden');
+                    contactForm.classList.add('form-visible');
+                    captured = true;
+                }, 200);
+            }
+        });
+
+        // Form Validation & WhatsApp Integration
+        const form = document.querySelector('.contact-form');
+        const formWrapper = document.getElementById('contactForm');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const nameInput = form.querySelector('input[type="text"]');
+            const emailInput = form.querySelector('input[type="email"]');
+            const messageInput = form.querySelector('textarea');
+            
+            let isValid = true;
+            
+            // Clear previous errors
+            clearErrors(form);
+            
+            // Validate Name
+            if (!nameInput.value.trim()) {
+                showError(nameInput, 'Please enter your name');
+                isValid = false;
+            }
+            
+            // Validate Email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailInput.value.trim()) {
+                showError(emailInput, 'Please enter your email');
+                isValid = false;
+            } else if (!emailRegex.test(emailInput.value)) {
+                showError(emailInput, 'Please enter a valid email');
+                isValid = false;
+            }
+            
+            // Validate Message
+            if (!messageInput.value.trim()) {
+                showError(messageInput, 'Please enter your message');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // Format WhatsApp message
+                const whatsappMessage = `New Inquiry from ZOUHIR.CAM:%0A%0AName: ${encodeURIComponent(nameInput.value)}%0AEmail: ${encodeURIComponent(emailInput.value)}%0AMessage: ${encodeURIComponent(messageInput.value)}`;
+                
+                // Open WhatsApp
+                const whatsappUrl = `https://wa.me/212699139275?text=${whatsappMessage}`;
+                window.open(whatsappUrl, '_blank');
+                
+                // Show success message
+                showSuccess();
+            }
+        });
+
+        function showError(input, message) {
+            input.classList.add('error');
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'error-message';
+            errorDiv.textContent = message;
+            input.parentNode.appendChild(errorDiv);
+        }
+
+        function clearErrors(form) {
+            const inputs = form.querySelectorAll('.form-input');
+            const errors = form.querySelectorAll('.error-message');
+            
+            inputs.forEach(input => input.classList.remove('error'));
+            errors.forEach(error => error.remove());
+        }
+
+        function showSuccess() {
+            // Hide form smoothly
+            form.style.opacity = '0';
+            form.style.transform = 'translateY(-20px)';
+            
+            setTimeout(() => {
+                form.innerHTML = `
+                    <div class="success-content">
+                        <div class="success-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                                <circle cx="12" cy="13" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="success-title">Your moment has been captured!</h3>
+                        <p class="success-text">Thank you for reaching out. I will get back to you shortly.</p>
+                    </div>
+                `;
+                form.style.opacity = '1';
+                form.style.transform = 'translateY(0)';
+                form.classList.add('success-form');
+            }, 400);
+        }
+    </script>
+</body>
+</html>
+
